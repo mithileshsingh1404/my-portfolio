@@ -65,8 +65,8 @@ const projectsData = [
     image:
       'https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=600&h=400&fit=crop',
     tech: ['React', 'Bootstrap', 'CSS3'],
-    liveUrl: '#',
-    githubUrl: '#',
+    liveUrl: 'https://my-portfolio-tawny-one-px9jhb6jei.vercel.app/',
+    githubUrl: 'https://my-portfolio-tawny-one-px9jhb6jei.vercel.app/',
   },
 ];
 
